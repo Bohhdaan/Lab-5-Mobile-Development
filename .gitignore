@@ -28,3 +28,7 @@ keystore.properties
 *.log
 *.tmp
 ~$*
+
+# Local tool settings
+.mcp.json
+AGENTS.md
