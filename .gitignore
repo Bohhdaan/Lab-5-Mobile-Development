@@ -32,3 +32,6 @@ keystore.properties
 # Local tool settings
 .mcp.json
 AGENTS.md
+
+# Word reports are kept outside the project folder
+*.docx
